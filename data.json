@@ -46,9 +46,7 @@
   },
   "viewPeriods": {},
   "ignoredPaths": [],
-  "ignoredTags": [
-    "routine"
-  ],
+  "ignoredTags": [],
   "ignoreCodeBlockTasks": true,
   "panelsPlaced": true,
   "sidebarIdleView": "inbox"
