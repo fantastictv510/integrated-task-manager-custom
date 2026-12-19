@@ -6867,3 +6867,41 @@ button.tm-options-update:disabled {
   box-shadow: none;
   outline: none;
 }
+
+/* Cursor-positioned sidebar-style new task modal */
+.tm-cursor-task-modal {
+  width: min(360px, calc(100vw - 24px));
+  max-width: min(360px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: var(--size-4-3);
+  overflow: visible;
+}
+
+.modal.tm-cursor-task-modal > .modal-close-button,
+.modal.tm-cursor-task-modal .modal-close-button,
+.modal.tm-cursor-task-modal > .modal-header {
+  display: none !important;
+}
+
+.tm-cursor-task-modal .modal-content {
+  margin: 0;
+  padding: 0;
+  max-height: calc(100dvh - 48px);
+  overflow-y: auto;
+}
+
+.tm-cursor-task-modal.is-positioned {
+  position: fixed;
+  margin: 0;
+}
+
+.tm-cursor-task-modal .tm-sidebar-footer.tm-sidebar-create {
+  align-items: center;
+  gap: var(--size-4-2);
+}
+
+.tm-cursor-task-modal .tm-cursor-modal-count {
+  margin-right: auto;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
